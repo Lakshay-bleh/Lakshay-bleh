@@ -6,6 +6,8 @@ I'm a founder, engineer and final-year computer science student in Delhi. I run 
 
 Make a fist at your laptop and the window comes with your hand. Open your hand at your phone and it lands there: the same page, the same second of the video. It uses two cameras, hand tracking and an encrypted line between your own devices. **Open source, and looking for contributors.**
 
+**[Throw a window in your browser](https://athena.escanor.in/?from=github)**, with your mouse or your real hand. [Set it up](https://athena.escanor.in/docs/tutorial) · [Code](https://github.com/Lakshay-bleh/Athena)
+
 ### Websites you play with
 
 Real-time 3D, built by hand in Three.js. Click one and scroll.
